@@ -1,0 +1,17 @@
+services:
+  api:
+    build: .
+    restart: always
+    environment:
+      ATLAS_TRUST_PROXY: "1"      # client IPs come from Caddy's X-Forwarded-For; only safe because the API port isn't published
+      ATLAS_RATE_PER_MIN: "120"
+  caddy:
+    image: caddy:2
+    restart: always
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on: [api]
+volumes:
+  caddy_data:

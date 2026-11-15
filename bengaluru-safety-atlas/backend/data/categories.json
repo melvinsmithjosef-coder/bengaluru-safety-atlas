@@ -1,0 +1,13 @@
+{
+  "_note": "Legal references are for orientation only; verify against the current statute text before publishing. FIRs registered from 1 July 2024 use BNS, earlier ones IPC, so a time series that spans that date must map both onto one category name.",
+  "crime": {
+    "murder": {"ipc": "302", "bns": "103"}, "theft": {"ipc": "379", "bns": "303"}, "robbery": {"ipc": "392", "bns": "309"},
+    "burglary": {}, "assault": {}, "kidnapping": {}, "cheating": {}, "cybercrime": {}, "other": {}
+  },
+  "women": {
+    "outraging_modesty": {"ipc": "354", "bns": "74"}, "sexual_harassment": {"ipc": "354A", "bns": "75"},
+    "voyeurism": {"ipc": "354C", "bns": "77"}, "stalking": {"ipc": "354D", "bns": "78"},
+    "rape": {"ipc": "376", "bns": "64"}, "pocso": {"note": "POCSO Act 2012; police-station level or coarser only"}
+  },
+  "road": {"fatal": {}, "grievous": {}, "minor": {}}
+}

@@ -1,0 +1,4 @@
+# Replace with your domain; Caddy fetches and renews the HTTPS certificate itself.
+api.example.com {
+    reverse_proxy api:8000
+}

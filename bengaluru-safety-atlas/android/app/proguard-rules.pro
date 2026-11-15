@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.**
+-keep,includedescriptorclasses class app.safetyatlas.**$$serializer { *; }
+-keepclassmembers class app.safetyatlas.** { *** Companion; }
+-keepclasseswithmembers class app.safetyatlas.** { kotlinx.serialization.KSerializer serializer(...); }

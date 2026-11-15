@@ -1,0 +1,4 @@
+sdk.dir=/path/to/Android/Sdk
+MAPS_API_KEY=your-google-maps-sdk-key
+# Emulator -> host machine is 10.0.2.2. For a phone use your server's https URL.
+API_BASE_URL=http://10.0.2.2:8000
