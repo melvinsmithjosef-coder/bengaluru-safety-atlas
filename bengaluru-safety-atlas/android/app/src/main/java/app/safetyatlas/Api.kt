@@ -11,7 +11,7 @@ import java.io.IOException
 import java.util.concurrent.TimeUnit
 
 /** Fetches JSON from the API; keeps the last good response on disk so the map still opens offline. */
-class Repository(ctx: Context, private val base: String = BuildConfig.API_BASE_URL) {
+class Repository(ctx: Context, private val base: String = BuildConfig.API_BASE_URL.trim().trimEnd('/')) {
     private val cacheDir = File(ctx.cacheDir, "api").apply { mkdirs() }
     private val client = OkHttpClient.Builder().callTimeout(20, TimeUnit.SECONDS)
         .cache(okhttp3.Cache(File(ctx.cacheDir, "http"), 20L * 1024 * 1024))   // honours the server's ETag: unchanged data costs no download
